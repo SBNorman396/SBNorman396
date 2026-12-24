@@ -1,16 +1,40 @@
-## Hi there 👋
+# Yo, I'm SBNorman396 🌙
 
-<!--
-**SBNorman396/SBNorman396** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Code. Coffee. Repeat. Full-stack engineer.
 
-Here are some ideas to get you started:
+> Sup. Security researcher, JavaScript & React enjoyer. Enjoys kayaking. Speaks German, Polish & a bit of Arabic. 🌿 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Spoken languages
+
+- Native Finnish, conversational Slovak
+
+### Fun fact
+
+- ⚡ I once fixed a bug by deleting code.
+
+### What I'm up to
+
+- 📚 Learning Go and Rust
+- 🧪 Exploring databases
+
+### Who am I
+
+- 🌱 Learning Finnish and Malay
+- 🎯 Interested in clean code and APIs
+- 🔭 Currently building a weekend experiment
+- 📍 Based in Toulouse France
+
+### Toolbox
+
+- `Python & Django`
+- `Kotlin`
+- `Python & SQL`
+- `Go & Docker`
+- `Bash`
+- `Go`
+
+_Happy coding!_
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
